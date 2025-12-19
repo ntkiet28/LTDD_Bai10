@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165426317250",
+    "project_id": "todolist-a0f26",
+    "storage_bucket": "todolist-a0f26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165426317250:android:8a35d81bdb3075daf1785b",
+        "android_client_info": {
+          "package_name": "com.example.baitap10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBajcKWTxiZztkx-wVS3j-i2pLTuoyUPGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
